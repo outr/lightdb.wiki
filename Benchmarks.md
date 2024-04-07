@@ -1,6 +1,6 @@
 This benchmark was written utilizing the data files from IMDB, which are posted here: https://datasets.imdbws.com.
 
-Disclaimer: As many people point out, database benchmarks are often worthless as there is such a broad range of use cases, and no benchmark can effectively represent your needs. This benchmark is no different. It was created to compare the relative performance of general uses only.
+_Disclaimer: As many people point out, database benchmarks are often worthless as there is such a broad range of use cases, and no benchmark can effectively represent your needs. This benchmark is no different. It was created to compare the relative performance of general uses only._
 
 The specific information used is the "Title Akas" (26,838,043 records) and "Title Basics" (8,081,413).
 
