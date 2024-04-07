@@ -12,4 +12,6 @@ However, in most use cases, reading speed is the most essential factor for consi
 
 ![Validate Ids](https://raw.githubusercontent.com/outr/lightdb/1.0/benchmark/graphs/validate-ids.svg)
 
+While it's arguable that this bare-metal embedded database benchmark is an unfair comparison because of the latency other databases have to account for, it is arguable that this is a prime reason a bare-metal database is worth considering. In the above graph, it's hard to see a clear indication of performance, but for comparison, LightDB is querying roughly 3,312,929 records per second 
+
 ![Search Titles](https://raw.githubusercontent.com/outr/lightdb/1.0/benchmark/graphs/search-titles.svg)
