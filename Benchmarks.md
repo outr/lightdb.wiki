@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/outr/lightdb/1.0/benchmark/graphs/imports.svg)
