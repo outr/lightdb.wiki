@@ -1,3 +1,5 @@
+# Benchmarks with 10 million generated records
+
 * Insert Records
 ![Insert Records](https://raw.githubusercontent.com/outr/lightdb/master/benchmark/charts/Insert%20Records-total-time.png)
 * Stream Records
