@@ -1,5 +1,5 @@
 * Insert Records
-![Insert Records](https://raw.githubusercontent.com/outr/lightdb/next2/benchmark/charts/Insert%20Records-total-time.png)
+![Insert Records](https://raw.githubusercontent.com/outr/lightdb/master/benchmark/charts/Insert%20Records-total-time.png)
 * Stream Records
 ![Stream Records](https://raw.githubusercontent.com/outr/lightdb/next2/benchmark/charts/Stream%20Records-total-time.png)
 * Stream Records Async
