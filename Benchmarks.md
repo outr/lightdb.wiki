@@ -2,6 +2,10 @@
 
 * Insert Records
 ![Insert Records](https://raw.githubusercontent.com/outr/lightdb/master/benchmark/charts/Insert%20Records-total-time.png)
+* Get Each Record
+![Get Each Record](https://raw.githubusercontent.com/outr/lightdb/master/benchmark/charts/Get%20Each%20Record-total-time.png)
+* Get Each Record Async
+![Get Each Record Async](https://raw.githubusercontent.com/outr/lightdb/master/benchmark/charts/Get%20Each%20Record%20Multi-total-time.png)
 * Stream Records
 ![Stream Records](https://raw.githubusercontent.com/outr/lightdb/master/benchmark/charts/Stream%20Records-total-time.png)
 * Stream Records Async
