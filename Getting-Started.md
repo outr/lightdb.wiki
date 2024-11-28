@@ -1,6 +1,6 @@
 # Getting Started with LightDB
 
-Welcome to the LightDB Getting Started tutorial. This guide will walk you through setting up and using **LightDB**, a high-performance embedded database. We'll use a sample application to explore its key features.
+This guide will walk you through setting up and using **LightDB**, a high-performance computational database. We'll use a sample application to explore its key features.
 
 ---
 
@@ -10,7 +10,6 @@ Ensure you have the following:
 
 - **Scala** installed
 - **SBT** (Scala Build Tool) installed
-- Familiarity with **ScalaTest** for unit testing
 
 ---
 
@@ -21,26 +20,7 @@ Ensure you have the following:
 Add the following dependency to your `build.sbt` file:
 
 ```scala
-libraryDependencies += "com.yourorganization" %% "lightdb" % "1.0.0"
-```
-
-Replace `"1.0.0"` with the latest version available.
-
----
-
-## Project Structure
-
-Your project should have the following structure:
-
-```
-src
-├── main
-│   └── scala
-│       └── YourApp.scala
-└── test
-    └── scala
-        └── spec
-            └── AbstractBasicSpec.scala
+libraryDependencies += "com.outr" %% "lightdb-all" % "<LATEST VERSION>"
 ```
 
 ---
@@ -49,7 +29,7 @@ src
 
 ### Step 1: Define Your Models
 
-LightDB uses **case classes** and **DocumentModel** for schema definitions. Here's an example of defining a `Person` and `City`:
+LightDB uses **Document** and **DocumentModel** for schema definitions. Here's an example of defining a `Person` and `City`:
 
 ```scala
 case class Person(
@@ -85,7 +65,7 @@ object City {
 Define the database with collections for each model:
 
 ```scala
-class MyDatabase extends LightDB {
+class DB extends LightDB {
   lazy val people: Collection[Person, Person.type] = collection(Person)
   lazy val cities: Collection[City, City.type] = collection(City)
 }
@@ -100,7 +80,7 @@ class MyDatabase extends LightDB {
 Instantiate and initialize the database:
 
 ```scala
-val db = new MyDatabase
+val db = new DB
 db.init()
 ```
 
@@ -123,33 +103,6 @@ Retrieve records using filters:
 db.people.transaction { implicit transaction =>
   val peopleIn20s = db.people.query.filter(_.age BETWEEN 20 -> 29).toList
   println(peopleIn20s)
-}
-```
-
----
-
-## Testing with ScalaTest
-
-LightDB integrates well with testing frameworks like ScalaTest. Here's how you can write tests:
-
-```scala
-class PersonSpec extends AbstractBasicSpec {
-  "The database" should {
-    "insert and retrieve a person" in {
-      val db = new MyDatabase
-      db.init()
-
-      val adam = Person(name = "Adam", age = 21)
-      db.people.transaction { implicit transaction =>
-        db.people.insert(adam)
-      }
-
-      db.people.transaction { implicit transaction =>
-        val retrieved = db.people(adam._id)
-        retrieved should be(adam)
-      }
-    }
-  }
 }
 ```
 
